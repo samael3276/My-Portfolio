@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="../CSS/Style.css">
+     <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+     <link rel="Icon" href="../Favicon/Favicon.jpg" type="image/x-icon">
+    </head>
+<body>
+        <div id="header">
+     <div class="container">
+        <nav>
+            <ul>
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div id="about">
+            <div class="container">
+                <div class="row">
+                    <div class="about-col-1">
+                     <img src="../Images/About3.png" alt="Profile Picture" title="Profile Picture">
+                    </div>
+                    <div class="about-col-2">
+                        <h1 class="sub-title">About Me</h1>
+                        <p class="intro">Hello! I'm Muhammad Nouman, a passionate Web developer with a knack for creating engaging and user-friendly websites. With a strong foundation in HTML, CSS, and JavaScript, I enjoy bringing ideas to life in the digital world. Let's connect and create something amazing together!</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="openTab('skills',event)">Skills</p>
+                        <p class="tab-links " onclick="openTab('experience',event)">Experience</p>
+                        <p class="tab-links " onclick="openTab('education',event)">Education</p>
+                    </div><br>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                           <li><span>HTML5:</span><br> Proficient in creating semantic and accessible web pages.</li>
+                            <li><span>CSS3:</span><br> Skilled in designing responsive layouts and animations.</li>
+                            <li><span>JavaScript:</span><br> Experienced in adding interactivity and dynamic content to websites.</li>
+                            <li><span>Python:</span><br> Proficient in backend development and scripting.</li>
+                            <li><span>C/C++:</span><br> Proficient in system-level programming and algorithm implementation.</li>
+                            <li><span>Ethical Hacking:</span><br> Knowledgeable in cybersecurity principles and penetration testing.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                    <ul> 
+                    <li><span>HTML5 & CSS3</span><br>Built personal and academic projects using semantic HTML and responsive CSS layouts.</li>
+                     <li><span>JavaScript</span><br>Added basic interactivity to websites.</li>
+                     <li><span>Python</span><br>Created small scripts and programs for learning automation and problem solving.</li>
+                     <li><span>C/C++</span><br>Practiced programming fundamentals, data structures, and basic algorithms in academic projects.</li>
+                     <li><span>Ethical Hacking</span><br>Studied cybersecurity basics, networking concepts, and introductory penetration testing techniques.</li>
+                     </ul>
+                    </div>
+
+                     <div class="tab-contents" id="education">
+                       <ul>
+                        <li><span>Matriculation (Computer Science)</span><br>Completed Matric with Computer Science, focusing on programming basics, mathematics, and IT fundamentals.</li>
+                        <li><span>Intermediate in Computer Science (ICS)</span><br>Studying core subjects including programming, computer theory, and problem-solving concepts.</li>
+                         <li><span>AI Engineering (Learning Phase)</span><br>Learning fundamentals of Artificial Intelligence, including Python, basic machine learning concepts, and AI tools.</li>   
+                       </ul>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </div>
+    </div> 
+ <script src="../JavaScript/Script.js"></script>
+</body>
+</html>
